@@ -1,140 +1,77 @@
-<div align="center">
+# Miguel Bahia
 
-<img alt="Miguel Bahia — Software Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:0F172A,100:1E293B&height=170&section=header&text=Miguel%20Bahia&fontSize=64&fontColor=F8FAFC&fontAlignY=42&desc=Software%20Engineer%20%C2%B7%20Automa%C3%A7%C3%A3o%20%C2%B7%20Produtos%20Escal%C3%A1veis&descAlignY=66&descSize=16&descColor=38BDF8&animation=fadeIn" />
+**Engenheiro de software pleno.** Construo produtos web de ponta a ponta com TypeScript, Next.js e NestJS, com foco em automação e engenharia de dados.
 
-<a href="https://github.com/Silver1529">
-  <img alt="Transformando complexidade em eficiência · Ciência da Computação na UNIP · NestJS, Next.js, TypeScript · Disponível para novos projetos" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Transformando+complexidade+em+efici%C3%AAncia.;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNIP;NestJS+%C2%B7+Next.js+%C2%B7+TypeScript;Dispon%C3%ADvel+para+novos+projetos" />
+Trabalho na Compare Plano de Saúde, estudo Ciência da Computação na UNIP e, pela D20 Software House, faço sites e sistemas para pequenas empresas. Estou disponível para novos projetos.
+
+[Portfólio](https://miguel-silva-tech.vercel.app/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/miguel-bahia-30094234b) &nbsp;&nbsp; [miguelbahia0602@gmail.com](mailto:miguelbahia0602@gmail.com)
+
+## No que estou trabalhando agora
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/coinnect-logo-dark.svg">
+  <img alt="Coinnect" src="assets/coinnect-logo.svg" width="260">
+</picture>
+
+**Um app de finanças pessoais que responde a uma pergunta: quanto ainda posso gastar até o próximo pagamento?**
+
+<a href="https://meu-coinnect.vercel.app">
+  <img alt="Coinnect no computador e no celular, com dados fictícios. No computador, a tela inicial mostra o valor livre para gastar, o próximo salário e onde está o dinheiro. No celular, a tela de pagamentos mostra o que deve entrar em janeiro." src="assets/coinnect.webp" width="100%">
 </a>
 
-<p>
-  <a href="https://miguel-silva-tech.vercel.app/" target="_blank">
-    <img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-0B1120?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/miguel-bahia-30094234b" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:miguelbahia0602@gmail.com">
-    <img alt="E-mail" src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+O saldo do banco não conta a história toda. O Coinnect desconta as contas que ainda vão vencer, o dinheiro guardado em caixinhas e os gastos a confirmar, e mostra o que sobra de verdade. Eu criei e uso todo dia, no computador e no Android.
 
-</div>
+O que há de interessante por dentro:
 
-<br>
+- **O servidor não lê as suas finanças.** Cada registro é cifrado no aparelho com AES-256-GCM antes do envio, e a senha nunca sai dele: o Argon2id gera uma chave para entrar e outra para abrir o cofre. Por isso, os cálculos rodam no aparelho.
+- **O salário segue o calendário brasileiro.** Dá para receber em parcelas, em dia fixo ou no enésimo dia útil, com feriados, horas extras e vale-refeição por dia útil.
+- **As regras do dinheiro não dependem de framework.** O domínio é TypeScript puro, em arquitetura hexagonal, e o ESLint barra qualquer importação que quebre essa fronteira.
+- **As taxas vêm do Banco Central.** O app acompanha CDI, Selic e IPCA pelas séries oficiais e usa o CDI para simular renda fixa.
+- **O visual muda com a época.** Natal, Ano-Novo e Páscoa têm tema próprio, e as animações param para quem prefere movimento reduzido.
 
-## Sobre mim
+Feito com TypeScript, Next.js 16, React 19, Tailwind 4, MongoDB Atlas, Zod e Vitest, em um monorepo Yarn. O app Android usa Capacitor e abre com biometria.
 
-```ts
-const miguel = {
-  idade: 20,
-  papel: "Engenheiro de Software Full Stack",
-  empresa: "Compare Plano de Saúde",
-  formacao: "Ciência da Computação @ UNIP",
-  foco: ["automação", "engenharia de dados", "produtos escaláveis"],
-  construindo_agora: "SyncRoutine — rastreamento de tempo e performance pessoal",
-  por_fora: "D20 Software House — sites e sistemas para pequenas empresas",
-  stack_do_dia_a_dia: ["NestJS", "Next.js", "TypeScript", "MongoDB"],
-  ambiente: "Linux · Ubuntu",
-  filosofia: "A tecnologia é o meio, a solução é o fim.",
-};
-```
+**[Conhecer o Coinnect](https://meu-coinnect.vercel.app)**
 
-<br>
+## Outros projetos
 
-## Destaques
-
-<div align="center">
-
-<a href="https://miguel-silva-tech.vercel.app/">
-  <img alt="Portfólio de Miguel Bahia, engenheiro de software full stack" src="assets/portfolio.png" width="100%" />
+<a href="https://geosort.onrender.com/">
+  <img alt="GeoSort: qual algoritmo organiza mais rápido o catálogo de imagens da Amazônia?" src="assets/geosort.png" width="420">
 </a>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://geosort.onrender.com/">
-        <img alt="GeoSort, benchmark de algoritmos de ordenação em C" src="assets/geosort.png" width="100%" />
-      </a>
-      <br>
-      <a href="https://geosort.onrender.com/"><b>Demo</b></a> · <a href="https://github.com/Silver1529/GeoSort"><b>Código</b></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://focos-arte.vercel.app/">
-        <img alt="Foco Arte, site institucional para construtora de drywall" src="assets/foco-arte.png" width="100%" />
-      </a>
-      <br>
-      <a href="https://focos-arte.vercel.app/"><b>Site</b></a> · <a href="https://github.com/Silver1529/Focos_Arte"><b>Código</b></a>
-    </td>
-  </tr>
-</table>
+**[GeoSort](https://github.com/Silver1529/GeoSort)** compara seis algoritmos de ordenação em C sobre um catálogo de imagens de satélite da Amazônia. Um servidor Node executa o programa compilado, e o painel mostra 120 medições e um mapa 3D em canvas, sem bibliotecas externas. Trabalho de Estrutura de Dados na UNIP. [Ver a demo](https://geosort.onrender.com/)
 
-</div>
+**[CRUD Dungeon](https://github.com/Silver1529/crud-dungeon)** é um jogo 2D que ensina CRUD: cada ação no mapa vira SQL real em um MySQL na AWS. Feito com Next.js, TypeScript e Kaplay. [Jogar](https://crud-dungeon.vercel.app)
 
-<br>
+**[SyncRoutine](https://github.com/Silver1529/SyncRoutine-)** registra tempo e performance pessoal, com relatórios do dia ao ano no fuso de quem usa. API em NestJS, painel em Next.js e contratos Zod compartilhados. Em desenvolvimento.
 
-## Projetos
+**[Eco Calc](https://pegadasecologicas.vercel.app/)** calcula a pegada de carbono com dados ajustados ao cenário brasileiro, em interface bilíngue. Feito com Next.js e TypeScript.
 
-### Pessoais e acadêmicos
+**[Meu portfólio](https://github.com/Silver1529/meu-portfolio)** documenta a stack projeto a projeto. Feito com Next.js 16, React 19, Tailwind 4 e Motion. [Visitar](https://miguel-silva-tech.vercel.app/)
 
-| Projeto | O que é | Stack | Links |
-| --- | --- | --- | --- |
-| 🛰️ **GeoSort** | Compara 6 algoritmos de ordenação em C sobre um catálogo de imagens de satélite da Amazônia. Um servidor Node executa o programa compilado e o painel mostra benchmark de 120 medições, mapa 3D em canvas com projeção própria e linha do tempo das capturas. Sem bibliotecas externas. APS de Estrutura de Dados na UNIP. | `C` `Node.js` `JavaScript` `Docker` | [Demo](https://geosort.onrender.com/) · [Código](https://github.com/Silver1529/GeoSort) |
-| ⏱️ **SyncRoutine** | Rastreador de tempo e performance pessoal. API NestJS e painel Next.js sobre MongoDB Atlas, com contratos Zod compartilhados entre o web e o futuro app mobile. Relatórios diário, semanal, mensal e anual agregados no fuso do usuário. | `NestJS` `Next.js` `MongoDB` `Zod` | Em desenvolvimento |
-| 🎮 **CRUD Dungeon** | Jogo 2D educacional que ensina CRUD jogando: cada ação vira SQL real rodando em MySQL na AWS. Back-end com CSRF, rate limit, Zod e prepared statements. | `Next.js` `TypeScript` `Kaplay` `MySQL` `AWS` | [Jogar](https://crud-dungeon.vercel.app) · [Código](https://github.com/Silver1529/crud-dungeon) |
-| 💰 **Coinnect** | Painel financeiro familiar full stack, com segurança como requisito central. | `NestJS` `Next.js` `MongoDB` | [Código](https://github.com/Silver1529/coinnect) |
-| 🧭 **Portfólio** | Meu site pessoal, com tema claro e escuro, animação de entrada e a stack documentada projeto a projeto. | `Next.js 16` `React 19` `Tailwind v4` `Motion` | [Site](https://miguel-silva-tech.vercel.app/) · [Código](https://github.com/Silver1529/meu-portfolio) |
-| 🌍 **Eco Calc** | Calculadora de pegada de carbono ajustada ao cenário brasileiro, com interface bilíngue. | `TypeScript` `Next.js` `Vercel` | [Demo](https://pegadasecologicas.vercel.app/) |
+### Para clientes
 
-### Para clientes (D20 Software House)
+**[D20 Software House](https://github.com/Silver1529/D20-Software-House)** abre com um dado de 20 faces em WebGL que cai, quica e sempre para no 20. A posição final é calculada com um quaternion, não por tentativa e erro. Feito com Three.js, React 19 e Vite. [Rolar o dado](https://d20-software-house.vercel.app)
 
-| Projeto | O que é | Stack | Links |
-| --- | --- | --- | --- |
-| 🎲 **D20 Software House** | Site da marca com abertura em WebGL: um icosaedro real de 20 faces numeradas cai, quica e crava no 20. A orientação de aterrissagem sai de um quaternion (`setFromUnitVectors`), não de tentativa e erro, com erro medido de 4.4e-16. Contraste WCAG AA calculado, não estimado. | `Three.js` `React 19` `TypeScript` `Vite` | [Site](https://d20-software-house.vercel.app) · [Código](https://github.com/Silver1529/D20-Software-House) |
-| 🏗️ **Foco Arte** | Site de uma construtora de drywall de São Paulo, migrado de estático para Next.js 16, com serviços, galeria de obras e formulário validado que envia o pedido de orçamento pelo WhatsApp. | `Next.js 16` `React 19` `Tailwind v4` `Zod` | [Site](https://focos-arte.vercel.app/) · [Código](https://github.com/Silver1529/Focos_Arte) |
-| 📊 **Iacontábil** | Colaboração no site de um escritório de contabilidade digital, com anti-spam Turnstile, e-mails via Resend, rate limit com Upstash e Lighthouse CI. | `Next.js 16` `Resend` `Upstash` `Playwright` | [Site](https://iacontabil.com.br) |
+**[Foco Arte](https://github.com/Silver1529/Focos_Arte)** é o site de uma construtora de drywall de São Paulo, com galeria de obras e pedido de orçamento pelo WhatsApp. Feito com Next.js 16, Tailwind 4 e Zod.
+
+**[Iacontábil](https://iacontabil.com.br)** é o site de um escritório de contabilidade digital em que colaborei, com proteção contra spam, e-mails pelo Resend, limite de requisições com Upstash e testes com Playwright.
 
 <details>
-<summary><b>Outros repositórios</b></summary>
+<summary>Repositórios menores</summary>
 <br>
 
-- **[Larry Journey](https://ll-livid-pi.vercel.app)**: site de fã que simula a interface de um app no celular, com linha do tempo, galeria e navegação por abas. `Vite` `Tailwind` · [Código](https://github.com/Silver1529/LL)
-- **[JS Treinos](https://github.com/Silver1529/JS-)**: exercícios de lógica em JavaScript, com migração para TypeScript.
+**[Larry Journey](https://github.com/Silver1529/LL)** é um site de fã que simula a interface de um app no celular. Feito com Vite e Tailwind.
+
+**[JS Treinos](https://github.com/Silver1529/JS-)** reúne exercícios de lógica em JavaScript, com migração para TypeScript.
 
 </details>
 
-<br>
+## Com o que trabalho
 
-## Stack
+- **Front-end:** TypeScript, React, Next.js, Tailwind, Three.js
+- **Back-end:** Node.js, NestJS, Express, Python, C, Selenium
+- **Dados:** MongoDB, PostgreSQL, MySQL, Redis, Prisma
+- **Infra e testes:** Docker, AWS, Vercel, Linux, Git, GitHub, GitLab, Vitest, Jest
 
-<div align="center">
-
-### Front-end
-
-<img alt="Next.js, React, TypeScript, Three.js, Tailwind, HTML, CSS" src="https://skillicons.dev/icons?i=nextjs,react,ts,threejs,tailwind,html,css" />
-
-### Back-end
-
-<img alt="NestJS, Node.js, Express, Redis, Python, C, Selenium" src="https://skillicons.dev/icons?i=nestjs,nodejs,express,redis,py,c,selenium" />
-
-### Dados & Infra
-
-<img alt="MongoDB, PostgreSQL, MySQL, Prisma, AWS, Docker, Vercel" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,aws,docker,vercel" />
-
-### Ferramentas
-
-<img alt="Linux, Ubuntu, Git, GitLab, GitHub, Vitest, Jest" src="https://skillicons.dev/icons?i=linux,ubuntu,git,gitlab,github,vitest,jest" />
-
-</div>
-
-<br>
-
-> [!NOTE]
-> Boa parte do meu trabalho do dia a dia fica em repositórios privados da empresa, no GitLab. Aqui estão os projetos pessoais, acadêmicos e para clientes. Para ver o que construo profissionalmente, o [portfólio](https://miguel-silva-tech.vercel.app/#experiencia) conta em detalhe.
-
-<br>
-
-<div align="center">
-
-<em>Construído com código limpo e muito ☕ por <strong>Miguel Bahia</strong>.</em>
-
-</div>
+Boa parte do meu dia a dia fica em repositórios privados da empresa. O [portfólio](https://miguel-silva-tech.vercel.app/#experiencia) conta essa parte em detalhe.
